@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Gold Banquet Hall, Tando Adam — New Year Royal Sale</title>
+
+  <!-- Open Graph & Social Sharing Meta Tags for WhatsApp Previews -->
+  <meta property="og:title" content="White Gold Banquet Hall, Tando Adam – New Year Special Sale (Rs. 80,000)" />
+  <meta property="og:description" content="Book before 15th January 2027 for Rs. 80,000 instead of Rs. 120,000. 800 Guests capacity & Aala Kitchen setup." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b1026" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display, Poppins & Noto Nastaliq Urdu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-sapphire: #0b1026;
+      --bg-plum: #240d2d;
+      --gold: #e6c87a;
+      --gold-light: #fff1c2;
+      --rose-gold: #d98b9b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(217, 139, 155, 0.16) 0%, transparent 40%),
+        radial-gradient(circle at 88% 20%, rgba(230, 200, 122, 0.14) 0%, transparent 42%),
+        linear-gradient(155deg, #0b1026 0%, #151433 42%, #240d2d 100%);
+      color: #f6f0e6;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .urdu-mode {
+      font-family: 'Noto Nastaliq Urdu', 'Poppins', serif;
+      line-height: 2.05 !important;
+    }
+
+    .urdu-mode h1,
+    .urdu-mode h2,
+    .urdu-mode h3 {
+      font-family: 'Noto Nastaliq Urdu', 'Playfair Display', serif !important;
+      line-height: 1.85 !important;
+    }
+
+    #sparkleCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .royal-card {
+      background: linear-gradient(145deg, rgba(21, 20, 51, 0.78), rgba(11, 16, 38, 0.88));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(230, 200, 122, 0.32);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 241, 194, 0.2);
+    }
+
+    .facility-tile {
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.05), rgba(36, 13, 45, 0.35));
+      border: 1px solid rgba(230, 200, 122, 0.24);
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .facility-tile:hover {
+      transform: translateY(-4px);
+      border-color: rgba(230, 200, 122, 0.65);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .shimmer-gold {
+      background: linear-gradient(90deg, #e6c87a 0%, #fff1c2 30%, #d98b9b 58%, #e6c87a 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerMove 6s linear infinite;
+    }
+
+    @keyframes shimmerMove {
+      to {
+        background-position: 220% center;
+      }
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fff1c2 0%, #e6c87a 45%, #d98b9b 100%);
+      color: #0b1026;
+      font-weight: 700;
+      box-shadow: 0 10px 26px rgba(230, 200, 122, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 14px 32px rgba(230, 200, 122, 0.42);
+    }
+
+    .btn-gold:active {
+      transform: scale(0.98);
+    }
+
+    /* Royal Wax-Seal Entrance Overlay */
+    #entranceOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: radial-gradient(circle at center, rgba(36, 13, 45, 0.88) 0%, rgba(11, 16, 38, 0.98) 68%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      transition: opacity 0.55s ease, visibility 0.55s ease;
+    }
+
+    #entranceOverlay.hidden-overlay {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .wax-seal {
+      width: 96px;
+      height: 96px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #fff1c2 0%, #e6c87a 35%, #d98b9b 75%, #240d2d 100%);
+      border: 2px solid rgba(255, 241, 194, 0.85);
+      box-shadow:
+        0 0 0 6px rgba(230, 200, 122, 0.18),
+        0 18px 40px rgba(0, 0, 0, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: sealPulse 2.8s ease-in-out infinite;
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+
+    /* Sticky Top Bar */
+    .sticky-bar {
+      background: rgba(11, 16, 38, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(230, 200, 122, 0.24);
+    }
+
+    /* Floating Pulsing WhatsApp Button */
+    .wa-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 45;
+      width: 58px;
+      height: 58px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+      border: 2px solid rgba(255, 241, 194, 0.65);
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      animation: waPulse 2.4s infinite;
+    }
+
+    @keyframes waPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42); }
+      50% { transform: scale(1.07); box-shadow: 0 12px 36px rgba(37, 211, 102, 0.62); }
+    }
+
+    /* Centered Owner Login Modal */
+    #ownerModal {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(6, 8, 22, 0.86);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 16px;
+    }
+
+    #ownerModal.active {
+      display: flex;
+    }
+
+    /* In-Page Toast Notification */
+    #toastBox {
+      position: fixed;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(11, 16, 38, 0.96);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(230, 200, 122, 0.85);
+      color: #fff1c2;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      z-index: 100000;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    #toastBox.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    #toastBox.toast-error {
+      border-color: #fb7185;
+      color: #fecdd3;
+    }
+
+    .input-error {
+      border-color: #fb7185 !important;
+      box-shadow: 0 0 0 3px rgba(251, 113, 133, 0.25);
+    }
+  </style>
+</head>
+<body class="relative">
+
+  <!-- Ambient Floating Gold Dust Canvas -->
+  <canvas id="sparkleCanvas" aria-hidden="true"></canvas>
+
+  <!-- 1) ROYAL WAX-SEAL ENTRANCE OVERLAY -->
+  <div id="entranceOverlay">
+    <div class="royal-card w-full max-w-md rounded-3xl p-8 text-center border border-[#e6c87a]/45">
+      <div class="wax-seal mx-auto mb-5">
+        <span class="font-display text-3xl font-bold text-[#0b1026] tracking-wider">WG</span>
+      </div>
+      <p data-i18n="overlayEyebrow" class="text-[11px] uppercase tracking-[0.28em] text-[#e6c87a] mb-2">
+        Royal Invitation
+      </p>
+      <h2 data-i18n="overlayTitle" class="font-display text-2xl sm:text-3xl shimmer-gold font-bold mb-1">
+        White Gold Banquet Hall
+      </h2>
+      <p data-i18n="heroCity" class="text-xs text-[#d98b9b] tracking-[0.2em] uppercase mb-5">Tando Adam</p>
+
+      <div class="inline-block rounded-full bg-[#e6c87a]/15 border border-[#e6c87a]/45 px-5 py-2 mb-7">
+        <span data-i18n="overlayWelcomeLabel" class="text-[11px] text-[#d98b9b] block">Specially Prepared For</span>
+        <strong id="overlayGuestName" class="text-base text-[#fff1c2] font-semibold">Valued Guest</strong>
+      </div>
+
+      <button id="openInvitationBtn" type="button" class="btn-gold w-full py-3.5 rounded-2xl text-sm sm:text-base cursor-pointer">
+        <span data-i18n="openBtn">Open Invitation ✨</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 2) STICKY TOP BAR -->
+  <header class="sticky-bar sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-full bg-gradient-to-br from-[#fff1c2] to-[#d98b9b] flex items-center justify-center shrink-0">
+          <span class="font-display text-xs font-extrabold text-[#0b1026]">WG</span>
+        </div>
+        <span class="text-xs sm:text-sm font-semibold text-[#fff1c2] truncate">
+          White Gold Banquet Hall • Tando Adam
+        </span>
+      </div>
+
+      <button
+        id="langToggleBtn"
+        type="button"
+        class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border border-[#e6c87a]/55 bg-[#151433]/85 text-[#fff1c2] hover:bg-[#e6c87a]/20 transition cursor-pointer"
+      >
+        EN | اردو
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="relative z-10 max-w-5xl mx-auto px-4 py-8 sm:py-12 space-y-8 sm:space-y-10">
+
+    <!-- 3) HERO SECTION -->
+    <section class="royal-card rounded-3xl p-6 sm:p-10 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#240d2d]/90 border border-[#e6c87a]/50 text-[11px] font-semibold tracking-wider text-[#fff1c2] mb-5">
+        <span>✨</span>
+        <span data-i18n="heroBadge">NEW YEAR SPECIAL SALE • 1 JAN – 15 JAN</span>
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-5xl font-extrabold shimmer-gold leading-tight mb-2">
+        White Gold Banquet Hall
+      </h1>
+      <p data-i18n="heroCity" class="text-sm sm:text-base text-[#d98b9b] font-medium tracking-[0.22em] uppercase mb-5">
+        Tando Adam
+      </p>
+
+      <div class="inline-block rounded-full bg-[#e6c87a]/12 border border-[#e6c87a]/40 px-5 py-1.5 mb-6">
+        <span class="text-xs sm:text-sm text-[#fff1c2]">
+          <span data-i18n="heroWelcome">Welcome,</span>
+          <strong id="heroGuestName" class="font-bold">Valued Guest</strong> ✨
+        </span>
+      </div>
+
+      <p data-i18n="heroDesc" class="max-w-2xl mx-auto text-sm sm:text-base text-[#e3dce8] leading-relaxed mb-8">
+        Celebrate weddings, receptions & grand family gatherings inside Tando Adam's most elegant banquet hall with 800-guest seating and Aala commercial kitchen facilities.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 max-w-lg mx-auto">
+        <button id="heroBookBtn" type="button" class="btn-gold w-full sm:w-auto px-7 py-3.5 rounded-2xl text-sm cursor-pointer">
+          <span data-i18n="heroCtaPrimary">Book on WhatsApp (0314-2089826)</span>
+        </button>
+        <a href="#offerSection" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl text-sm font-semibold border border-[#e6c87a]/55 text-[#fff1c2] hover:bg-[#e6c87a]/12 transition text-center">
+          <span data-i18n="heroCtaSecondary">View Offer Details</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4) PRICING HIGHLIGHT CARD + 5) LIVE COUNTDOWN TIMER -->
+    <section id="offerSection" class="royal-card rounded-3xl p-6 sm:p-10 text-center">
+      <div class="inline-block px-4 py-1 rounded-full bg-[#d98b9b]/20 border border-[#d98b9b]/60 text-[#fff1c2] text-xs font-bold tracking-wider mb-4">
+        <span data-i18n="savePill">SAVE Rs. 40,000 • 33% OFF</span>
+      </div>
+
+      <h2 data-i18n="offerHeading" class="font-display text-2xl sm:text-3xl shimmer-gold font-bold mb-2">
+        New Year Exclusive Booking Offer
+      </h2>
+      <p data-i18n="offerValidity" class="text-xs sm:text-sm text-[#d9d2e6] mb-6">
+        Valid: 1st January – 15th January 2027
+      </p>
+
+      <div class="flex flex-wrap items-baseline justify-center gap-4 sm:gap-6 mb-8">
+        <span class="text-xl sm:text-2xl text-[#9fa8c4] line-through font-medium">Rs. 120,000</span>
+        <span class="text-4xl sm:text-5xl font-extrabold text-[#fff1c2]">Rs. 80,000</span>
+      </div>
+
+      <p data-i18n="countdownLabel" class="text-[11px] uppercase tracking-[0.25em] text-[#e6c87a] font-semibold mb-3">
+        Offer Ends In
+      </p>
+      <div class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto">
+        <div class="facility-tile rounded-2xl py-3.5 px-2">
+          <span id="cdDays" class="block text-2xl sm:text-3xl font-bold text-[#fff1c2]">00</span>
+          <small data-i18n="cdDaysLbl" class="text-[10px] uppercase tracking-wider text-[#d98b9b]">Days</small>
+        </div>
+        <div class="facility-tile rounded-2xl py-3.5 px-2">
+          <span id="cdHours" class="block text-2xl sm:text-3xl font-bold text-[#fff1c2]">00</span>
+          <small data-i18n="cdHoursLbl" class="text-[10px] uppercase tracking-wider text-[#d98b9b]">Hours</small>
+        </div>
+        <div class="facility-tile rounded-2xl py-3.5 px-2">
+          <span id="cdMins" class="block text-2xl sm:text-3xl font-bold text-[#fff1c2]">00</span>
+          <small data-i18n="cdMinsLbl" class="text-[10px] uppercase tracking-wider text-[#d98b9b]">Mins</small>
+        </div>
+        <div class="facility-tile rounded-2xl py-3.5 px-2">
+          <span id="cdSecs" class="block text-2xl sm:text-3xl font-bold text-[#fff1c2]">00</span>
+          <small data-i18n="cdSecsLbl" class="text-[10px] uppercase tracking-wider text-[#d98b9b]">Secs</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6) 3-CARD VENUE GALLERY + 6 GRAND FACILITIES -->
+    <section class="royal-card rounded-3xl p-6 sm:p-9">
+      <div class="text-center mb-7">
+        <p data-i18n="galEyebrow" class="text-[11px] uppercase tracking-[0.25em] text-[#d98b9b] font-semibold mb-1">
+          Visual Showcase
+        </p>
+        <h2 data-i18n="galHeading" class="font-display text-2xl sm:text-3xl shimmer-gold font-bold">
+          Grand Venue Gallery
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+        <article class="facility-tile rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative h-40 w-full bg-gradient-to-br from-[#240d2d] via-[#151433] to-[#0b1026] flex items-center justify-center">
+            <svg viewBox="0 0 320 160" class="w-full h-full opacity-95" aria-hidden="true">
+              <path d="M52 142 L52 68 Q160 12 268 68 L268 142" fill="none" stroke="#e6c87a" stroke-width="2.5" />
+              <circle cx="160" cy="40" r="7" fill="#fff1c2" />
+              <rect x="112" y="108" width="96" height="22" rx="9" fill="#d98b9b" opacity="0.28" stroke="#fff1c2" stroke-width="1.2" />
+              <line x1="28" y1="142" x2="292" y2="142" stroke="#d98b9b" stroke-width="1.5" opacity="0.7" />
+            </svg>
+            <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-[#0b1026]/85 border border-[#e6c87a]/45 text-[10px] text-[#fff1c2]">Stage</span>
+          </div>
+          <div class="p-4 text-center">
+            <h3 data-i18n="g1Title" class="text-sm font-bold text-[#fff1c2] mb-1">Grand Stage & Lighting</h3>
+            <p data-i18n="g1Desc" class="text-xs text-[#d6cfe4]">Royal floral arches, chandelier ambiance & custom stage setup.</p>
+          </div>
+        </article>
+
+        <article class="facility-tile rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative h-40 w-full bg-gradient-to-br from-[#0b1026] via-[#240d2d]/70 to-[#151433] flex items-center justify-center">
+            <svg viewBox="0 0 320 160" class="w-full h-full opacity-95" aria-hidden="true">
+              <circle cx="160" cy="34" r="16" fill="none" stroke="#fff1c2" stroke-width="1.8" />
+              <circle cx="160" cy="34" r="6" fill="#d98b9b" />
+              <circle cx="78" cy="108" r="17" fill="#e6c87a" opacity="0.25" stroke="#fff1c2" stroke-width="1.2" />
+              <circle cx="160" cy="108" r="21" fill="#e6c87a" opacity="0.3" stroke="#fff1c2" stroke-width="1.2" />
+              <circle cx="242" cy="108" r="17" fill="#e6c87a" opacity="0.25" stroke="#fff1c2" stroke-width="1.2" />
+              <line x1="28" y1="142" x2="292" y2="142" stroke="#e6c87a" stroke-width="1.4" opacity="0.6" />
+            </svg>
+            <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-[#0b1026]/85 border border-[#d98b9b]/55 text-[10px] text-[#d98b9b]">800 Guests</span>
+          </div>
+          <div class="p-4 text-center">
+            <h3 data-i18n="g2Title" class="text-sm font-bold text-[#fff1c2] mb-1">Luxury Seating (800 Guests)</h3>
+            <p data-i18n="g2Desc" class="text-xs text-[#d6cfe4]">Spacious air-conditioned hall crafted for grand wedding dinners.</p>
+          </div>
+        </article>
+
+        <article class="facility-tile rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative h-40 w-full bg-gradient-to-br from-[#240d2d] via-[#0b1026] to-[#151433] flex items-center justify-center">
+            <svg viewBox="0 0 320 160" class="w-full h-full opacity-95" aria-hidden="true">
+              <path d="M92 114 A68 48 0 0 1 228 114 Z" fill="#e6c87a" opacity="0.24" stroke="#fff1c2" stroke-width="2" />
+              <circle cx="160" cy="60" r="6" fill="#d98b9b" />
+              <rect x="78" y="114" width="164" height="10" rx="5" fill="#e6c87a" opacity="0.85" />
+            </svg>
+            <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-[#0b1026]/85 border border-[#e6c87a]/45 text-[10px] text-[#fff1c2]">Aala Kitchen</span>
+          </div>
+          <div class="p-4 text-center">
+            <h3 data-i18n="g3Title" class="text-sm font-bold text-[#fff1c2] mb-1">Aala Kitchen & Catering</h3>
+            <p data-i18n="g3Desc" class="text-xs text-[#d6cfe4]">Hygienic commercial kitchen setup built for royal feasts.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center mb-6">
+        <p data-i18n="facEyebrow" class="text-[11px] uppercase tracking-[0.25em] text-[#e6c87a] font-semibold mb-1">
+          Premium Amenities
+        </p>
+        <h2 data-i18n="facHeading" class="font-display text-2xl sm:text-3xl shimmer-gold font-bold">
+          Grand Facilities
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="facility-tile rounded-2xl p-5 text-center">
+          <div class="text-2xl mb-2">👥</div>
+          <h3 data-i18n="f1Title" class="text-sm font-bold text-[#fff1c2] mb-1">800 Guests</h3>
+          <p data-i18n="f1Desc" class="text-xs text-[#d6cfe4]">Spacious seating layout for grand Baraat, Walima & family events.</p>
+        </div>
+        <div class="facility-tile rounded-2xl p-5 text-center">
+          <div class="text-2xl mb-2">🍽️</div>
+          <h3 data-i18n="f2Title" class="text-sm font-bold text-[#fff1c2] mb-1">Aala Kitchen</h3>
+          <p data-i18n="f2Desc" class="text-xs text-[#d6cfe4]">Clean, full-scale commercial kitchen setup for catering teams.</p>
+        </div>
+        <div class="facility-tile rounded-2xl p-5 text-center">
+          <div class="text-2xl mb-2">❄️</div>
+          <h3 data-i18n="f3Title" class="text-sm font-bold text-[#fff1c2] mb-1">AC Grand Hall</h3>
+          <p data-i18n="f3Desc" class="text-xs text-[#d6cfe4]">Powerful climate control keeping guests comfortable year-round.</p>
+        </div>
+        <div class="facility-tile rounded-2xl p-5 text-center">
+          <div class="text-2xl mb-2">👑</div>
+          <h3 data-i18n="f4Title" class="text-sm font-bold text-[#fff1c2] mb-1">Bridal Suites</h3>
+          <p data-i18n="f4Desc" class="text-xs text-[#d6cfe4]">Private, furnished rooms for the bride, groom & family.</p>
+        </div>
+        <div class="facility-tile rounded-2xl p-5 text-center">
+          <div class="text-2xl mb-2">🚗</div>
+          <h3 data-i18n="f5Title" class="text-sm font-bold text-[#fff1c2] mb-1">Valet Parking</h3>
+          <p data-i18n="f5Desc" class="text-xs text-[#d6cfe4]">Wide, secure parking zone with easy main-road guest access.</p>
+        </div>
+        <div class="facility-tile rounded-2xl p-5 text-center">
+          <div class="text-2xl mb-2">⚡</div>
+          <h3 data-i18n="f6Title" class="text-sm font-bold text-[#fff1c2] mb-1">Power Backup</h3>
+          <p data-i18n="f6Desc" class="text-xs text-[#d6cfe4]">Heavy-duty generator backup for uninterrupted lighting & AC.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) INTERACTIVE BOOKING INQUIRY FORM -->
+    <section class="royal-card rounded-3xl p-6 sm:p-9">
+      <div class="text-center mb-6">
+        <p data-i18n="formEyebrow" class="text-[11px] uppercase tracking-[0.25em] text-[#d98b9b] font-semibold mb-1">
+          Reserve Your Date
+        </p>
+        <h2 data-i18n="formHeading" class="font-display text-2xl sm:text-3xl shimmer-gold font-bold">
+          Instant Booking Inquiry
+        </h2>
+        <p data-i18n="formSub" class="text-xs text-[#cfc8dc] mt-1">
+          Send your New Year Sale (Rs. 80,000) inquiry straight to WhatsApp.
+        </p>
+      </div>
+
+      <form id="bookingForm" novalidate class="space-y-4 max-w-2xl mx-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label data-i18n="lblClientName" for="bName" class="block text-xs font-medium text-[#fff1c2] mb-1.5">Client Name</label>
+            <input id="bName" type="text" placeholder="e.g. Tariq Mehmood" class="w-full rounded-xl bg-[#0b1026]/85 border border-[#e6c87a]/35 px-4 py-3 text-sm text-white placeholder-[#8a94b3] focus:outline-none focus:border-[#e6c87a]" />
+          </div>
+          <div>
+            <label data-i18n="lblEventType" for="bEvent" class="block text-xs font-medium text-[#fff1c2] mb-1.5">Event Type</label>
+            <select id="bEvent" class="w-full rounded-xl bg-[#0b1026]/85 border border-[#e6c87a]/35 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#e6c87a]">
+              <option value="Baraat">Baraat</option>
+              <option value="Walima">Walima</option>
+              <option value="Mehndi">Mehndi</option>
+              <option value="Nikah">Nikah</option>
+              <option value="Corporate">Corporate</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label data-i18n="lblEventDate" for="bDate" class="block text-xs font-medium text-[#fff1c2] mb-1.5">Event Date</label>
+            <input id="bDate" type="date" class="w-full rounded-xl bg-[#0b1026]/85 border border-[#e6c87a]/35 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#e6c87a]" />
+          </div>
+          <div>
+            <label data-i18n="lblGuestCount" for="bGuests" class="block text-xs font-medium text-[#fff1c2] mb-1.5">Guest Count (Up to 800)</label>
+            <input id="bGuests" type="number" min="50" max="800" placeholder="e.g. 500" class="w-full rounded-xl bg-[#0b1026]/85 border border-[#e6c87a]/35 px-4 py-3 text-sm text-white placeholder-[#8a94b3] focus:outline-none focus:border-[#e6c87a]" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-gold w-full py-3.5 rounded-2xl text-sm sm:text-base cursor-pointer mt-2">
+          <span data-i18n="formSubmit">Send Booking Inquiry on WhatsApp 💬</span>
+        </button>
+      </form>
+    </section>
+
+    <!-- 8) VENUE LOCATION & CONTACT CARD -->
+    <section class="royal-card rounded-3xl p-6 sm:p-8 text-center">
+      <h2 data-i18n="locHeading" class="font-display text-2xl shimmer-gold font-bold mb-2">
+        Venue Location & Direct Contact
+      </h2>
+      <p data-i18n="locAddress" class="text-sm text-[#f6f0e6] font-medium mb-6">
+        📍 White Gold Banquet Hall, Tando Adam
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto">
+        <a href="tel:+923142089826" class="px-5 py-3 rounded-xl text-sm font-semibold border border-[#e6c87a]/50 bg-[#0b1026]/70 text-[#fff1c2] hover:bg-[#e6c87a]/15 transition text-center">
+          📞 0314-2089826
+        </a>
+        <button id="locWaBtn" type="button" class="btn-gold px-5 py-3 rounded-xl text-sm cursor-pointer">
+          <span data-i18n="waBtnShort">💬 WhatsApp</span>
+        </button>
+        <button id="locMapBtn" type="button" class="px-5 py-3 rounded-xl text-sm font-semibold border border-[#d98b9b]/55 bg-[#240d2d]/60 text-[#fff1c2] hover:bg-[#240d2d] transition cursor-pointer">
+          <span data-i18n="mapBtn">🗺️ Google Maps</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 11) HIDDEN PASSWORD-PROTECTED OWNER LINK GENERATOR -->
+    <section id="ownerGeneratorPanel" style="display: none;" class="royal-card rounded-3xl p-6 sm:p-8 border-2 border-[#e6c87a]/75">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-[11px] font-semibold mb-1">
+            🔓 Owner Mode Unlocked
+          </span>
+          <h2 class="font-display text-xl sm:text-2xl text-[#fff1c2] font-bold">
+            Personalized Guest Link Generator
+          </h2>
+        </div>
+        <button id="lockOwnerPanelBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold border border-rose-400/60 bg-rose-500/15 text-rose-200 hover:bg-rose-500/30 transition cursor-pointer">
+          🔒 Lock & Hide
+        </button>
+      </div>
+
+      <p class="text-xs text-[#d6cfe4] mb-4">
+        Enter a guest or client name to generate a personalized link (<code class="text-[#e6c87a]">?guest=Name</code>).
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-3 mb-4">
+        <input id="genNameInput" type="text" placeholder="e.g. Tariq Sahib" class="flex-1 rounded-xl bg-[#0b1026]/85 border border-[#e6c87a]/45 px-4 py-3 text-sm text-white placeholder-[#8a94b3] focus:outline-none focus:border-[#e6c87a]" />
+        <button id="genCopyBtn" type="button" class="btn-gold px-6 py-3 rounded-xl text-sm cursor-pointer shrink-0">
+          Copy Link
+        </button>
+      </div>
+
+      <div id="genUrlPreview" class="rounded-xl bg-[#0b1026]/90 border border-[#e6c87a]/30 p-3 text-xs text-[#e6c87a] break-all mb-4">—</div>
+
+      <div class="flex flex-wrap gap-3">
+        <button id="genPreviewBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold border border-[#e6c87a]/50 text-[#fff1c2] hover:bg-[#e6c87a]/15 transition cursor-pointer">
+          👁️ Preview Greeting
+        </button>
+        <button id="genWaSendBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white transition cursor-pointer">
+          📲 Send via WhatsApp
+        </button>
+      </div>
+    </section>
+
+    <!-- 9) COMPACT BOTTOM ADVERTISING SECTION — KS DIGITAL DAWAT -->
+    <section class="royal-card rounded-2xl p-5 sm:p-6 border border-[#e6c87a]/30 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p class="text-[10px] uppercase tracking-[0.25em] text-[#d98b9b] font-semibold mb-0.5">
+          Digital Experience Crafted By
+        </p>
+        <h3 class="font-display text-lg sm:text-xl shimmer-gold font-bold">
+          KS Digital Dawat
+        </h3>
+        <p class="text-xs text-[#d6cfe4]">
+          <em>Har Dawat, Ab Digital Andaz Mein!</em> • Founder: <strong class="text-[#fff1c2]">Muhammad Hakim</strong>
+        </p>
+      </div>
+
+      <button id="ksOrderBtn" type="button" class="btn-gold px-5 py-2.5 rounded-xl text-xs sm:text-sm cursor-pointer shrink-0">
+        Order Yours • 0327-7655240
+      </button>
+    </section>
+
+    <!-- FOOTER WITH SUBTLE OWNER LOGIN BUTTON -->
+    <footer class="relative z-30 flex flex-wrap items-center justify-between gap-2 px-1 pb-20 pr-24 text-[11px] text-[#a5acc8]">
+      <span>© 2027 White Gold Banquet Hall, Tando Adam.</span>
+      <button
+        id="ownerLoginTrigger"
+        type="button"
+        class="relative z-30 px-3 py-1.5 rounded-full border border-[#e6c87a]/35 bg-[#0b1026]/80 text-[#e6c87a] hover:bg-[#e6c87a]/20 transition cursor-pointer"
+      >
+        🔒 Owner Login
+      </button>
+    </footer>
+  </main>
+
+  <!-- OWNER LOGIN MODAL -->
+  <div id="ownerModal" role="dialog" aria-modal="true" aria-labelledby="ownerModalTitle">
+    <div class="royal-card w-full max-w-sm rounded-3xl p-6 text-center border border-[#e6c87a]/65 relative shadow-2xl">
+      <button id="ownerModalCloseX" type="button" aria-label="Close modal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-[#fff1c2] text-sm cursor-pointer">
+        ✕
+      </button>
+      <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-[#e6c87a]/15 border border-[#e6c87a]/55 flex items-center justify-center text-xl">
+        🔒
+      </div>
+      <h3 id="ownerModalTitle" class="font-display text-xl text-[#fff1c2] font-bold mb-1">Owner Access</h3>
+      <p class="text-xs text-[#cfc8dc] mb-4">Enter owner password to unlock the Guest Link Generator.</p>
+
+      <form id="ownerLoginForm" class="space-y-3">
+        <div class="relative">
+          <input
+            id="ownerPasswordInput"
+            type="password"
+            autocomplete="off"
+            placeholder="Enter password"
+            class="w-full rounded-xl bg-[#0b1026]/90 border border-[#e6c87a]/45 px-4 py-3 pr-11 text-sm text-white text-center placeholder-[#8a94b3] focus:outline-none focus:border-[#e6c87a]"
+          />
+          <button id="toggleOwnerPassBtn" type="button" aria-label="Show or hide password" class="absolute right-3 top-1/2 -translate-y-1/2 text-[#e6c87a] text-sm cursor-pointer p-1">
+            👁️
+          </button>
+        </div>
+        <p id="ownerLoginError" class="hidden text-xs text-rose-300 font-medium">
+          Invalid password / غلط پاس ورڈ
+        </p>
+        <div class="flex gap-2">
+          <button id="ownerModalCancel" type="button" class="flex-1 py-2.5 rounded-xl text-xs font-semibold border border-[#e6c87a]/40 text-[#fff1c2] hover:bg-white/10 cursor-pointer">
+            Cancel
+          </button>
+          <button type="submit" class="flex-1 btn-gold py-2.5 rounded-xl text-xs cursor-pointer">
+            Unlock
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 10) FLOATING PULSING WHATSAPP BUTTON -->
+  <button id="waFloatBtn" type="button" class="wa-float" aria-label="Chat on WhatsApp 0314-2089826">
+    <svg viewBox="0 0 32 32" class="w-7 h-7 fill-white" aria-hidden="true">
+      <path d="M16 .5C7.44.5.5 7.44.5 16c0 2.74.72 5.41 2.08 7.77L.5 31.5l7.95-2.08A15.44 15.44 0 0 0 16 31.5c8.56 0 15.5-6.94 15.5-15.5S24.56.5 16 .5zm0 28.25c-2.44 0-4.82-.65-6.9-1.88l-.49-.29-4.72 1.24 1.26-4.6-.32-.51A12.7 12.7 0 0 1 3.25 16C3.25 8.97 8.97 3.25 16 3.25S28.75 8.97 28.75 16 23.03 28.75 16 28.75zm7-9.52c-.38-.19-2.26-1.12-2.61-1.24-.35-.13-.6-.19-.86.19-.25.38-.98 1.24-1.2 1.5-.22.25-.44.28-.82.09-.38-.19-1.61-.59-3.07-1.89-1.13-1.01-1.9-2.26-2.12-2.64-.22-.38-.02-.59.17-.78.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.09-.19-.86-2.07-1.18-2.83-.31-.74-.62-.64-.86-.65h-.73c-.25 0-.66.09-1.01.47-.35.38-1.33 1.3-1.33 3.17s1.36 3.68 1.55 3.93c.19.25 2.68 4.09 6.5 5.74.91.39 1.62.63 2.17.8.91.29 1.74.25 2.4.15.73-.11 2.26-.92 2.58-1.81.32-.89.32-1.65.22-1.81-.09-.16-.35-.25-.73-.44z"/>
+    </svg>
+  </button>
+
+  <!-- IN-PAGE TOAST NOTIFICATION -->
+  <div id="toastBox" role="status" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var BOOKING_WA_PHONE = '923142089826';
+      var KS_WA_PHONE = '923277655240';
+      var OWNER_TOKEN = 'Z29sZDI3';
+      var currentLang = 'en';
+      var toastTimer = null;
+
+      function openWhatsApp(phone, msg) {
+        var url = 'https://' + 'wa.me/' + phone + '?text=' + encodeURIComponent(msg);
+        window.open(url, '_blank');
+      }
+
+      function openGoogleMaps() {
+        var mapUrl = 'https://' + 'www.google.com/maps/search/?api=1&query=' + encodeURIComponent('White Gold Banquet Hall Tando Adam');
+        window.open(mapUrl, '_blank');
+      }
+
+      var toastBox = document.getElementById('toastBox');
+      function showToast(msg, isError) {
+        toastBox.textContent = msg;
+        if (isError) {
+          toastBox.classList.add('toast-error');
+        } else {
+          toastBox.classList.remove('toast-error');
+        }
+        toastBox.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastBox.classList.remove('show');
+        }, 3000);
+      }
+
+      // Personalized guest name via ?guest=Name
+      var overlayGuestName = document.getElementById('overlayGuestName');
+      var heroGuestName = document.getElementById('heroGuestName');
+      function setGuestName(name) {
+        var clean = name && name.trim() ? name.trim() : 'Valued Guest';
+        overlayGuestName.textContent = clean;
+        heroGuestName.textContent = clean;
+      }
+
+      try {
+        var params = new URLSearchParams(window.location.search);
+        setGuestName(params.get('guest'));
+      } catch (err) {
+        setGuestName('');
+      }
+
+      // Entrance Overlay
+      var entranceOverlay = document.getElementById('entranceOverlay');
+      document.getElementById('openInvitationBtn').addEventListener('click', function () {
+        entranceOverlay.classList.add('hidden-overlay');
+        setTimeout(function () {
+          entranceOverlay.style.display = 'none';
+        }, 550);
+      });
+
+      // Gold Dust Sparkle Canvas
+      var canvas = document.getElementById('sparkleCanvas');
+      var ctx = canvas.getContext('2d');
+      var particles = [];
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      function initParticles() {
+        particles = [];
+        var count = Math.min(45, Math.floor(window.innerWidth / 30));
+        for (var i = 0; i < count; i++) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            r: Math.random() * 2 + 0.6,
+            vy: Math.random() * 0.35 + 0.12,
+            alpha: Math.random() * 0.65 + 0.2,
+            color: Math.random() > 0.35 ? '230, 200, 122' : '217, 139, 155'
+          });
+        }
+      }
+
+      function animateParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (var i = 0; i < particles.length; i++) {
+          var p = particles[i];
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(' + p.color + ',' + p.alpha + ')';
+          ctx.fill();
+          p.y -= p.vy;
+          if (p.y < -10) {
+            p.y = canvas.height + 10;
+            p.x = Math.random() * canvas.width;
+          }
+        }
+        window.requestAnimationFrame(animateParticles);
+      }
+
+      resizeCanvas();
+      initParticles();
+      animateParticles();
+      window.addEventListener('resize', function () {
+        resizeCanvas();
+        initParticles();
+      });
+
+      // Live Countdown Timer to January 15, 2027 23:59:59
+      var targetTime = new Date('Jan 15, 2027 23:59:59').getTime();
+      function updateCountdown() {
+        var diff = targetTime - Date.now();
+        if (diff <= 0) {
+          document.getElementById('cdDays').textContent = '00';
+          document.getElementById('cdHours').textContent = '00';
+          document.getElementById('cdMins').textContent = '00';
+          document.getElementById('cdSecs').textContent = '00';
+          return;
+        }
+        var d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        var h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        var m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        var s = Math.floor((diff % (1000 * 60)) / 1000);
+        document.getElementById('cdDays').textContent = String(d).padStart(2, '0');
+        document.getElementById('cdHours').textContent = String(h).padStart(2, '0');
+        document.getElementById('cdMins').textContent = String(m).padStart(2, '0');
+        document.getElementById('cdSecs').textContent = String(s).padStart(2, '0');
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // WhatsApp & Map Buttons
+      document.getElementById('heroBookBtn').addEventListener('click', function () {
+        openWhatsApp(BOOKING_WA_PHONE, 'Assalam-o-Alaikum, mujhe White Gold Banquet Hall, Tando Adam ki New Year Sale (Rs. 80,000) booking ke baare mein maloomat chahiye.');
+      });
+      document.getElementById('locWaBtn').addEventListener('click', function () {
+        openWhatsApp(BOOKING_WA_PHONE, 'Assalam-o-Alaikum, mujhe White Gold Banquet Hall, Tando Adam ki availability check karni hai.');
+      });
+      document.getElementById('waFloatBtn').addEventListener('click', function () {
+        openWhatsApp(BOOKING_WA_PHONE, 'Assalam-o-Alaikum, White Gold Banquet Hall ki New Year Sale (1-15 Jan, Rs. 80,000) ke liye rabta karna hai.');
+      });
+      document.getElementById('locMapBtn').addEventListener('click', openGoogleMaps);
+      document.getElementById('ksOrderBtn').addEventListener('click', function () {
+        openWhatsApp(KS_WA_PHONE, 'Assalam-o-Alaikum, maine White Gold Banquet Hall ka demo dekha hai. Mujhe KS Digital Dawat se digital invitation banwana hai.');
+      });
+
+      // Instant Booking Inquiry Form
+      document.getElementById('bookingForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameEl = document.getElementById('bName');
+        var dateEl = document.getElementById('bDate');
+        var guestsEl = document.getElementById('bGuests');
+        var eventType = document.getElementById('bEvent').value;
+
+        nameEl.classList.remove('input-error');
+        dateEl.classList.remove('input-error');
+        guestsEl.classList.remove('input-error');
+
+        var name = nameEl.value.trim();
+        var date = dateEl.value;
+        var guests = parseInt(guestsEl.value, 10);
+        var hasError = false;
+
+        if (!name) { nameEl.classList.add('input-error'); hasError = true; }
+        if (!date) { dateEl.classList.add('input-error'); hasError = true; }
+        if (!guests || guests < 50 || guests > 800) { guestsEl.classList.add('input-error'); hasError = true; }
+
+        if (hasError) {
+          showToast(currentLang === 'ur' ? 'براہ کرم تمام ضروری خانے درست پُر کریں' : 'Please complete all fields accurately.', true);
+          return;
+        }
+
+        var msg = 'Assalam-o-Alaikum, mujhe White Gold Banquet Hall, Tando Adam ki New Year Sale (Rs. 80,000) mein booking karwani hai:\nName: ' + name + '\nEvent: ' + eventType + '\nDate: ' + date + '\nGuests: ' + guests;
+        showToast(currentLang === 'ur' ? 'واٹس ایپ کھل رہا ہے...' : 'Opening WhatsApp Inquiry... 💬');
+        openWhatsApp(BOOKING_WA_PHONE, msg);
+      });
+
+      // EN | Urdu Language Toggle
+      var i18n = {
+        en: {
+          overlayEyebrow: 'Royal Invitation',
+          overlayTitle: 'White Gold Banquet Hall',
+          overlayWelcomeLabel: 'Specially Prepared For',
+          openBtn: 'Open Invitation ✨',
+          heroBadge: 'NEW YEAR SPECIAL SALE • 1 JAN – 15 JAN',
+          heroCity: 'Tando Adam',
+          heroWelcome: 'Welcome,',
+          heroDesc: "Celebrate weddings, receptions & grand family gatherings inside Tando Adam's most elegant banquet hall with 800-guest seating and Aala commercial kitchen facilities.",
+          heroCtaPrimary: 'Book on WhatsApp (0314-2089826)',
+          heroCtaSecondary: 'View Offer Details',
+          savePill: 'SAVE Rs. 40,000 • 33% OFF',
+          offerHeading: 'New Year Exclusive Booking Offer',
+          offerValidity: 'Valid: 1st January – 15th January 2027',
+          countdownLabel: 'Offer Ends In',
+          cdDaysLbl: 'Days', cdHoursLbl: 'Hours', cdMinsLbl: 'Mins', cdSecsLbl: 'Secs',
+          galEyebrow: 'Visual Showcase',
+          galHeading: 'Grand Venue Gallery',
+          g1Title: 'Grand Stage & Lighting', g1Desc: 'Royal floral arches, chandelier ambiance & custom stage setup.',
+          g2Title: 'Luxury Seating (800 Guests)', g2Desc: 'Spacious air-conditioned hall crafted for grand wedding dinners.',
+          g3Title: 'Aala Kitchen & Catering', g3Desc: 'Hygienic commercial kitchen setup built for royal feasts.',
+          facEyebrow: 'Premium Amenities',
+          facHeading: 'Grand Facilities',
+          f1Title: '800 Guests', f1Desc: 'Spacious seating layout for grand Baraat, Walima & family events.',
+          f2Title: 'Aala Kitchen', f2Desc: 'Clean, full-scale commercial kitchen setup for catering teams.',
+          f3Title: 'AC Grand Hall', f3Desc: 'Powerful climate control keeping guests comfortable year-round.',
+          f4Title: 'Bridal Suites', f4Desc: 'Private, furnished rooms for the bride, groom & family.',
+          f5Title: 'Valet Parking', f5Desc: 'Wide, secure parking zone with easy main-road guest access.',
+          f6Title: 'Power Backup', f6Desc: 'Heavy-duty generator backup for uninterrupted lighting & AC.',
+          formEyebrow: 'Reserve Your Date',
+          formHeading: 'Instant Booking Inquiry',
+          formSub: 'Send your New Year Sale (Rs. 80,000) inquiry straight to WhatsApp.',
+          lblClientName: 'Client Name', lblEventType: 'Event Type', lblEventDate: 'Event Date', lblGuestCount: 'Guest Count (Up to 800)',
+          formSubmit: 'Send Booking Inquiry on WhatsApp 💬',
+          locHeading: 'Venue Location & Direct Contact',
+          locAddress: '📍 White Gold Banquet Hall, Tando Adam',
+          waBtnShort: '💬 WhatsApp',
+          mapBtn: '🗺️ Google Maps'
+        },
+        ur: {
+          overlayEyebrow: 'شاہی دعوت نامہ',
+          overlayTitle: 'وائٹ گولڈ بینکوئٹ ہال',
+          overlayWelcomeLabel: 'خصوصی طور پر آپ کے لیے',
+          openBtn: 'دعوت نامہ کھولیں ✨',
+          heroBadge: 'نیو ایئر اسپیشل سیل • یکم جنوری تا 15 جنوری',
+          heroCity: 'ٹنڈو آدم',
+          heroWelcome: 'خوش آمدید،',
+          heroDesc: 'ٹنڈو آدم کے سب سے شاندار بینکوئٹ ہال میں اپنی شادیوں اور تقریبات کو یادگار بنائیں — 800 مہمانوں کی گنجائش اور اعلیٰ کچن کی سہولت کے ساتھ۔',
+          heroCtaPrimary: 'واٹس ایپ پر بکنگ کریں (0314-2089826)',
+          heroCtaSecondary: 'آفر کی تفصیلات دیکھیں',
+          savePill: '40,000 روپے کی بچت • 33% ڈسکاؤنٹ',
+          offerHeading: 'نیو ایئر خصوصی بکنگ آفر',
+          offerValidity: 'میعاد: یکم جنوری تا 15 جنوری 2027',
+          countdownLabel: 'آفر ختم ہونے میں باقی وقت',
+          cdDaysLbl: 'دن', cdHoursLbl: 'گھنٹے', cdMinsLbl: 'منٹ', cdSecsLbl: 'سیکنڈ',
+          galEyebrow: 'تصویری جھلک',
+          galHeading: 'گرینڈ ہال گیلری',
+          g1Title: 'شاہی اسٹیج اور لائٹنگ', g1Desc: 'پھولوں کی سجاوٹ، جھومر اور خوبصورت برائیڈل اسٹیج۔',
+          g2Title: '800 مہمانوں کی نشستیں', g2Desc: 'کشادہ ایئر کنڈیشنڈ ہال، شاندار تقریبات کے لیے بہترین۔',
+          g3Title: 'اعلیٰ کچن اور کیٹرنگ', g3Desc: 'شاہی کھانوں کے لیے مکمل اور صاف ستھرا کمرشل کچن۔',
+          facEyebrow: 'اعلیٰ سہولیات',
+          facHeading: 'شاندار خصوصیات',
+          f1Title: '800 مہمان', f1Desc: 'بڑی بارات، ولیمہ اور فیملی تقریبات کے لیے کشادہ نشستیں۔',
+          f2Title: 'اعلیٰ کچن', f2Desc: 'کیٹرنگ ٹیم کے لیے مکمل اور معیاری کچن کی سہولت۔',
+          f3Title: 'ایئر کنڈیشنڈ ہال', f3Desc: 'ہر موسم میں مہمانوں کے لیے آرام دہ ماحول۔',
+          f4Title: 'برائیڈل سوئٹس', f4Desc: 'دلہن، دولہا اور فیملی کے لیے پرائیویٹ لگژری رومز۔',
+          f5Title: 'ویلیٹ پارکنگ', f5Desc: 'مہمانوں کی گاڑیوں کے لیے محفوظ اور کشادہ پارکنگ۔',
+          f6Title: 'پاور بیک اپ', f6Desc: 'بغیر تعطل کے ہیوی ڈیوٹی جنریٹر کی سہولت۔',
+          formEyebrow: 'اپنی تاریخ محفوظ کریں',
+          formHeading: 'فوری بکنگ انکوائری',
+          formSub: 'نیو ایئر سیل (80,000 روپے) کی بکنگ کے لیے تفصیلات واٹس ایپ کریں۔',
+          lblClientName: 'کلائنٹ کا نام', lblEventType: 'تقریب کی قسم', lblEventDate: 'تقریب کی تاریخ', lblGuestCount: 'مہمانوں کی تعداد (800 تک)',
+          formSubmit: 'واٹس ایپ پر بکنگ انکوائری بھیجیں 💬',
+          locHeading: 'ہال کی لوکیشن اور رابطہ',
+          locAddress: '📍 وائٹ گولڈ بینکوئٹ ہال، ٹنڈو آدم',
+          waBtnShort: '💬 واٹس ایپ',
+          mapBtn: '🗺️ گوگل میپس'
+        }
+      };
+
+      document.getElementById('langToggleBtn').addEventListener('click', function () {
+        currentLang = currentLang === 'en' ? 'ur' : 'en';
+        document.body.classList.toggle('urdu-mode', currentLang === 'ur');
+        document.documentElement.setAttribute('dir', currentLang === 'ur' ? 'rtl' : 'ltr');
+        var dict = i18n[currentLang];
+        var nodes = document.querySelectorAll('[data-i18n]');
+        for (var i = 0; i < nodes.length; i++) {
+          var key = nodes[i].getAttribute('data-i18n');
+          if (dict[key]) nodes[i].textContent = dict[key];
+        }
+      });
+
+      // Hidden Owner Login Modal & Generator (Pure JS btoa check)
+      var ownerModal = document.getElementById('ownerModal');
+      var ownerGeneratorPanel = document.getElementById('ownerGeneratorPanel');
+      var ownerPasswordInput = document.getElementById('ownerPasswordInput');
+      var ownerLoginError = document.getElementById('ownerLoginError');
+      var toggleOwnerPassBtn = document.getElementById('toggleOwnerPassBtn');
+
+      function openOwnerModal() {
+        ownerLoginError.classList.add('hidden');
+        ownerPasswordInput.value = '';
+        ownerPasswordInput.type = 'password';
+        toggleOwnerPassBtn.textContent = '👁️';
+        ownerModal.classList.add('active');
+        setTimeout(function () { ownerPasswordInput.focus(); }, 100);
+      }
+
+      function closeOwnerModal() {
+        ownerModal.classList.remove('active');
+      }
+
+      document.getElementById('ownerLoginTrigger').addEventListener('click', openOwnerModal);
+      document.getElementById('ownerModalCancel').addEventListener('click', closeOwnerModal);
+      document.getElementById('ownerModalCloseX').addEventListener('click', closeOwnerModal);
+      ownerModal.addEventListener('click', function (e) {
+        if (e.target === ownerModal) closeOwnerModal();
+      });
+
+      toggleOwnerPassBtn.addEventListener('click', function () {
+        var hidden = ownerPasswordInput.type === 'password';
+        ownerPasswordInput.type = hidden ? 'text' : 'password';
+        toggleOwnerPassBtn.textContent = hidden ? '🙈' : '👁️';
+        ownerPasswordInput.focus();
+      });
+
+      document.getElementById('ownerLoginForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var entered = ownerPasswordInput.value.trim();
+        if (btoa(entered) === OWNER_TOKEN) {
+          closeOwnerModal();
+          ownerGeneratorPanel.style.display = 'block';
+          setTimeout(function () {
+            ownerGeneratorPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }, 80);
+          showToast('Owner Mode Unlocked 🔓');
+        } else {
+          ownerLoginError.classList.remove('hidden');
+          ownerPasswordInput.value = '';
+          ownerPasswordInput.focus();
+          showToast('Invalid password / غلط پاس ورڈ', true);
+        }
+      });
+
+      document.getElementById('lockOwnerPanelBtn').addEventListener('click', function () {
+        ownerGeneratorPanel.style.display = 'none';
+        showToast('Panel Locked & Hidden 🔒');
+      });
+
+      // Personalized Link Generator
+      var genNameInput = document.getElementById('genNameInput');
+      var genUrlPreview = document.getElementById('genUrlPreview');
+
+      function buildPersonalizedUrl() {
+        var base = window.location.href.split('?')[0];
+        var name = genNameInput.value.trim();
+        return name ? base + '?guest=' + encodeURIComponent(name) : base;
+      }
+
+      function updateLinkPreview() {
+        genUrlPreview.textContent = buildPersonalizedUrl();
+      }
+
+      genNameInput.addEventListener('input', updateLinkPreview);
+      updateLinkPreview();
+
+      document.getElementById('genCopyBtn').addEventListener('click', function () {
+        var url = buildPersonalizedUrl();
+        var temp = document.createElement('textarea');
+        temp.value = url;
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+          showToast('Personalized link copied! ✨');
+        } catch (err) {
+          showToast('Could not copy link', true);
+        }
+        document.body.removeChild(temp);
+      });
+
+      document.getElementById('genPreviewBtn').addEventListener('click', function () {
+        setGuestName(genNameInput.value.trim() || 'Valued Guest');
+        entranceOverlay.style.display = 'flex';
+        entranceOverlay.classList.remove('hidden-overlay');
+      });
+
+      document.getElementById('genWaSendBtn').addEventListener('click', function () {
+        var guest = genNameInput.value.trim() || 'Valued Guest';
+        var url = buildPersonalizedUrl();
+        var msg = 'Assalam-o-Alaikum ' + guest + '! White Gold Banquet Hall, Tando Adam ki New Year Special Sale (Rs. 80,000) ka personalized invitation link:\n' + url;
+        openWhatsApp(BOOKING_WA_PHONE, msg);
+      });
+    });
+  </script>
+</body>
+</html>
